@@ -1,0 +1,144 @@
+#first{
+ font-family: sans-serif;
+   height:45px;
+   width: 100%; 
+   background: #1c2c48;
+}
+.font-margin{
+   margin-right:15px;
+ margin-left: 15px;
+   font-family: sans-serif;  
+}
+.Rewarded-top{
+   color: rgb(255, 255, 255);
+   font-size: 15px;
+   font-weight: 400;
+   font-size: 15px;
+   font-weight: 400;
+   font-size: 15px;
+   font-weight: 400;
+   width: 100%;
+  
+}
+.book-meeting{ 
+   text-align: right;  
+   color:white;
+   font-size: 15px
+   font-size: 15px;
+   font-weight: 400;
+   font-family: sans-serif;
+   margin-top: -33px;
+
+}
+.main-logo{
+   margin-top: 50px;
+   height: 65%;
+   display: inline;
+}        
+*{
+   margin-right:15px;
+ margin-left: 15px;
+
+   color: #42474c;
+   font-size: 15px;
+  font-weight: px;
+  text-align:right;
+  margin-top: -54px;
+  font-family: sans-serif;
+}
+    
+.button{
+   color: #fff;
+   background-color: #E82866;
+   font-size: 16px;
+   padding: 11px 35px;
+   position: relative;
+   border-radius: 3px;
+   }
+.p{
+   font-size: 15px;
+   font-weight: 400;
+   margin-top: 150px;
+   color: #112146;
+   display: block;
+       
+
+}
+#imgage{
+   text-align: right;
+   margin-top: -670px;
+        margin-left: 553px;
+        display: block;
+        width: 60%;
+        height: auto;
+}
+.p2{
+   font-size: 74px;
+        line-height: 74px;
+        margin-left: 40px;
+        margin-top: -18px;
+    }
+
+.p3{
+   font-size: 74px;
+        line-height: 74px;
+        margin-left: 40px;
+        color: rgb(255, 0, 24);
+        margin-top: -65px;
+        
+
+
+}
+#button2{
+   color: #fff;
+   background-color: #E82866;
+   font-size: 16px;
+   padding: 11px 35px;
+   position: relative;
+   border-radius: 3px;
+   transition: all .3s ease-in-out;
+   -webkit-transition: all .3s ease-in-out;
+   margin-left: 40px;
+}
+#button3{
+   border-radius: 3px;
+   border: 1px solid #E82866;
+   background: #fff;
+   color: #e82866;
+   position: relative;
+   padding: 11px 20px 11px 50px;
+   margin-left: 30px;
+   
+}
+
+.p4{
+   font-size: 15px;
+   font-weight: 400;
+   margin-left: 40px;
+   margin-bottom: 150px;
+   color: #112146;
+
+}Password.1
+.title2-heading4{
+   color: #112146;
+   font-size: 12px;
+   margin-bottom: 0.5rem;
+   font-weight: 500;
+   line-height: 1.2;
+   vertical-align: middle;
+   margin-left: 17px;
+}
+.title2-heading3{
+}
+.we-bring{
+   margin-left: 17px;
+}
+.learn-more{
+   margin-left: 17px;
+   line-height: 60px;
+}
+.arrow{
+   height: 20px;
+   width: 20px;
+}
+<img class="font-margin img-branding" src="image/PTI Web Tec/branding.png" alt="">
